@@ -1,0 +1,37 @@
+{
+  "name": "teste-tecnico",
+  "version": "1.0.0",
+  "description": "Teste Técnico - Automação E2E com Cypress e TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:edge": "cypress run --browser edge"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/betogouvea/Teste-tecnico.git"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "qa",
+    "typescript"
+  ],
+  "author": "José Roberto",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/betogouvea/Teste-tecnico/issues"
+  },
+  "homepage": "https://github.com/betogouvea/Teste-tecnico#readme",
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "cypress": "^15.11.0",
+    "cypress-real-events": "^1.15.0",
+    "typescript": "^5.9.3"
+  }
+}
